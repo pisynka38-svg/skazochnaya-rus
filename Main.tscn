@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cda3uqts0vrk"]
+
+[ext_resource type="Texture2D" uid="uid://2q8082r8rxc4" path="res://sprites/tsar.png" id="1_glv2v"]
+
+[node name="Node3D" type="Node3D" unique_id=800209258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0394274, 0, 0)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=87208243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7979032, 0.9416409, -0.3322938)
+offset = Vector2(0, 0.018)
+billboard = 1
+fixed_size = true
+texture = ExtResource("1_glv2v")
+
+[node name="Camera3D" type="Camera3D" parent="Sprite3D" unique_id=2033806497]
+transform = Transform3D(1, 0, 0, 0, -0.6755902, 0.7372773, 0, -0.7372773, -0.6755902, -0.371, 2, 6)
+current = true
