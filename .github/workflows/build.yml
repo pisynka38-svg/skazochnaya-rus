@@ -47,7 +47,7 @@ jobs:
         run: |
           chmod -R u+w .
           mkdir -p build
-          HOME=$PWD ./godot --headless --no-window --export-release "Android" build/skazochnaya-rus.apk
+          ./godot --headless --no-window --export-release "Android" build/skazochnaya-rus.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
