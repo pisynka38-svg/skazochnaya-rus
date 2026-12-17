@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cda3uqts0vrk"]
 
-[ext_resource type="Texture2D" uid="uid://2q8082r8rxc4" path="res://sprites/tsar.png" id="1_glv2v"]
+[ext_resource type="Texture2D" path="res://tsar.png" id="1_glv2v"]
 
 [node name="Node3D" type="Node3D" unique_id=800209258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0394274, 0, 0)
