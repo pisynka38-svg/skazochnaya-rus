@@ -43,11 +43,11 @@ jobs:
           unzip -q templates.tpz -d ~/.local/share/godot/export_templates/4.3.stable/
           mv ~/.local/share/godot/export_templates/4.3.stable/templates/* ~/.local/share/godot/export_templates/4.3.stable/
           rmdir ~/.local/share/godot/export_templates/4.3.stable/templates
-
       - name: Build APK
         run: |
+          chmod -R u+w .
           mkdir -p build
-          ./godot --headless --export-release "Android" build/skazochnaya-rus.apk
+          HOME=$PWD ./godot --headless --no-window --export-release "Android" build/skazochnaya-rus.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
